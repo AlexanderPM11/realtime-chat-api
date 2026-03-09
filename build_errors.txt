@@ -1,0 +1,8 @@
+﻿C:\Program Files\dotnet\sdk\10.0.103\Microsoft.Common.CurrentVersion.targets(5381,5): error MSB3027: Could not copy "C:\Projects\Personal\Programacion\RealTimeApp\RealTimeApp.Api\obj\Debug\net8.0\apphost.exe" to "bin\Debug\net8.0\RealTimeApp.Api.exe". Exceeded retry count of 10. Failed. The file is locked by: "RealTimeApp.Api (11208)" [C:\Projects\Personal\Programacion\RealTimeApp\RealTimeApp.Api\RealTimeApp.Api.csproj]
+C:\Program Files\dotnet\sdk\10.0.103\Microsoft.Common.CurrentVersion.targets(5381,5): error MSB3021: Unable to copy file "C:\Projects\Personal\Programacion\RealTimeApp\RealTimeApp.Api\obj\Debug\net8.0\apphost.exe" to "bin\Debug\net8.0\RealTimeApp.Api.exe". The process cannot access the file 'C:\Projects\Personal\Programacion\RealTimeApp\RealTimeApp.Api\bin\Debug\net8.0\RealTimeApp.Api.exe' because it is being used by another process. [C:\Projects\Personal\Programacion\RealTimeApp\RealTimeApp.Api\RealTimeApp.Api.csproj]
+
+Build FAILED.
+    22 Warning(s)
+    2 Error(s)
+
+Time Elapsed 00:00:13.91
